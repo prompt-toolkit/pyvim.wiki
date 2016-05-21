@@ -1,0 +1,1 @@
+* [@tony](https://github.com/tony)'s configuration (see [.pyvimrc](https://github.com/tony/.dot-config/blob/master/.pyvimrc)). [Global escape function](https://github.com/tony/.dot-config/blob/abffc67976b00862097cf65d57760b6749cbeac1/.pyvimrc#L55) that can exit search, command and visual modes.
